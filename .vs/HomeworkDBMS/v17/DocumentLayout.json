@@ -1,0 +1,48 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\omemi\\OneDrive\\Masa\u00FCst\u00FC\\DBMSproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCA44578-A836-4459-9966-A7410D29E796}|HomeworkDBMS\\HomeworkDBMS.csproj|c:\\users\\omemi\\onedrive\\masa\u00FCst\u00FC\\dbmsproject\\homeworkdbms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCA44578-A836-4459-9966-A7410D29E796}|HomeworkDBMS\\HomeworkDBMS.csproj|solutionrelative:homeworkdbms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\omemi\\OneDrive\\Masa\u00FCst\u00FC\\DBMSproject\\HomeworkDBMS\\Form1.cs",
+              "RelativeDocumentMoniker": "HomeworkDBMS\\Form1.cs",
+              "ToolTip": "C:\\Users\\omemi\\OneDrive\\Masa\u00FCst\u00FC\\DBMSproject\\HomeworkDBMS\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "HomeworkDBMS\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T14:03:13.606Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
